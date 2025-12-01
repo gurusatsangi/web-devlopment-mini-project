@@ -1,9 +1,9 @@
-🧮 Calculator Web App
+## 🧮 Calculator Web App
 
 A simple, clean, and responsive Calculator Web Application built using HTML, CSS, and JavaScript.
 This project performs basic arithmetic operations and includes a stylish UI with gradient buttons and a smooth display area.
 
-🚀 Features
+# 🚀 Features
 
 ✔ Basic arithmetic operations:
    +, -, ×, /, %
@@ -21,7 +21,7 @@ Calculator UI
 
 (Replace with your actual screenshot or keep as it is.)
 
-🛠️ Tech Stack
+# 🛠️ Tech Stack
 
 HTML5 – Structure
 
@@ -36,7 +36,7 @@ calculator/
 │── script.js
 │── README.md
 
-🔧 How to Run
+# 🔧 How to Run
 
 Clone this repository:
 
@@ -48,12 +48,12 @@ Open the folder.
 Run index.html in your browser
 (or use Live Server in VS Code).
 
-🧩 Code Highlights
-HTML
+# 🧩 Code Highlights
+- HTML
 
 Handles layout of buttons, display screen, and calculator container.
 
-CSS
+- CSS
 
 Gradient UI
 
@@ -63,13 +63,13 @@ Modern look with rounded corners
 
 Hover & active effects
 
-JavaScript
+- JavaScript
 
 Full evaluation using event listeners
 
 Handles AC, DEL, %, decimal, and chain operations
 
-📚 Learning Outcomes
+# 📚 Learning Outcomes
 
 By building this project, you learn:
 
@@ -83,7 +83,7 @@ Designing gradients and shadows
 
 Making responsive components
 
-🎯 Future Improvements
+# 🎯 Future Improvements
 
 Possible upgrades:
 
@@ -95,7 +95,7 @@ Add dark/light theme toggle
 
 Save previous calculations
 
-🤝 Contributing
+# 🤝 Contributing
 
 Pull requests are welcome!
 For major changes, please open an issue first to discuss what you would like to change.
