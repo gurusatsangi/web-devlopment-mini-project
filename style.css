@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+h1{
+  color: aliceblue;
+  font-size: 85px;
+  position: fixed;
+  top: 50px;
+  font-weight: 900;
+ 
+}
+
+body {
+  background: linear-gradient(#474449, #2D232E);
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.calculator {
+  background:linear-gradient(#0892d0,#4b0082);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  width: 360px;
+}
+
+.calculator input {
+  width: 100%;
+  height: 100px;
+  background: linear-gradient(#BFBDC1, #6D6975);
+  border: none;
+  color:black;
+  font-size: 24px;
+  text-align: right;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.calculator div {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0;
+}
+
+
+.calculator button {
+  width: 70px;
+  height: 60px;
+  border: none;
+  margin: 5px;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  background:linear-gradient(#BCE7FC, #C491B1);
+  color: rgb(17, 14, 39);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.calculator button:hover {
+  background:linear-gradient(#BFBDC1, #6D6975);
+}
+
+.calculator button:active {
+  background:linear-gradient(#022F40, #38AECC);
+}
+
+button.equal{
+  background: linear-gradient( #E43D00, #FFE900);
+}
